@@ -1,0 +1,82 @@
+================================================================================
+PROJECT ROBO — MASTER CHECKLIST (do not submit until every box is checked)
+================================================================================
+
+PHASE 1 — BEFORE YOU RECORD
+[ ] Log in to the SROT platform
+[ ] Select project name: ROBO
+[ ] Read ALL project instructions on the platform
+[ ] Note your assigned Task ID (format: ROBO_TID0000000)
+[ ] Note environment category (home / office / warehouse / workshop / outdoor)
+[ ] Read the full task prompt and understand the activity to record
+[ ] Confirm recording matches prompt AND environment category
+
+CAMERA SETUP (required — rejection if wrong)
+[ ] Wearable POV only: GoPro head mount OR qualifying smart glasses
+[ ] Head-mounted (NOT handheld, NOT tripod, NOT chest-only if unstable)
+[ ] Settings: MP4 format
+[ ] Resolution: minimum 720p (prefer 1080p or 4K)
+[ ] Frame rate: 30 FPS or higher
+[ ] Test short clip: stable POV, hands/objects visible, good lighting
+
+PHASE 2 — DURING RECORDING
+[ ] Record naturally and continuously (real workflow, not staged)
+[ ] Keep movement stable — avoid shaking or fast head turns
+[ ] Good lighting; scene clearly visible
+[ ] Hands and interacted objects visible when possible
+[ ] No long idle periods or off-task distractions
+[ ] Complete the full task from start to finish in one clip (if required)
+
+PHASE 3 — AFTER RECORDING (on your PC)
+[ ] Copy original file to: C:\Project\ROBO\01_backup_originals\
+[ ] Rename file exactly: ROBO_TID0000000.mp4  (use YOUR Task ID)
+[ ] Place renamed copy in: C:\Project\ROBO\02_ready_to_submit\
+[ ] Run validation script (see below) — fix any FAIL before submitting
+
+PHASE 4 — PRE-SUBMISSION QA (automated + manual)
+Run in PowerShell:
+  cd C:\Project\ROBO\scripts
+  .\Validate-RoboVideo.ps1 -VideoPath "C:\Project\ROBO\02_ready_to_submit\ROBO_TID0000000.mp4"
+
+Automated checks:
+[ ] File extension is .mp4
+[ ] Minimum resolution 720p (height >= 720)
+[ ] Frame rate >= 30 FPS (preferred)
+[ ] File plays without corruption
+
+Manual checks (watch the full video):
+[ ] POV is stable and clearly head-mounted wearable
+[ ] Activity is natural, not staged or artificial
+[ ] Task is clear and identifiable throughout
+[ ] Correct environment type for the assignment
+[ ] No excessive idle or unclear footage
+[ ] Metadata/description on SROT platform is accurate and complete
+
+PHASE 5 — SUBMIT ON SROT
+[ ] Upload the validated MP4 as final output
+[ ] Filename on disk matches Task ID before upload
+[ ] Log submission in: C:\Project\ROBO\03_submitted_log\submission_log.csv
+
+================================================================================
+REJECTION TRIGGERS (avoid these)
+================================================================================
+  x Unstable / shaky POV
+  x Handheld or tripod footage
+  x Staged or unnatural activity
+  x Missing or poor description
+  x Wrong environment tagging
+  x Idle footage or unclear task
+  x Wrong camera placement (not head-mounted wearable)
+  x Below 720p or wrong format
+  x Wrong filename
+
+================================================================================
+ACCEPTANCE CONDITIONS (aim for these)
+================================================================================
+  + Clear, complete task flow start to finish
+  + Stable wearable POV throughout
+  + Accurate metadata on platform
+  + Realistic, natural human activity
+  + MP4, 720p+, 30+ FPS, proper naming
+
+================================================================================

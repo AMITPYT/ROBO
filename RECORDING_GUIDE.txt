@@ -1,0 +1,43 @@
+PROJECT ROBO — Quick Recording Guide
+====================================
+
+WHAT TO RECORD
+  First-person (egocentric) video of real human activities in:
+  - Home
+  - Office / workspace
+  - Warehouse / industrial
+  - Workshop / maintenance
+  - Outdoor
+
+  Follow the exact task prompt assigned on SROT for each Task ID.
+
+CAMERA
+  - GoPro (head strap) or smart glasses meeting specs
+  - Head-mounted, stable POV
+  - MP4 | 720p min (1080p/4K preferred) | 30+ FPS
+
+DO
+  - Natural, continuous workflow
+  - Good lighting
+  - Show hands and objects you interact with
+  - One clear task per video matching the prompt
+
+DO NOT
+  - Handheld phone filming
+  - Tripod / fixed camera pretending to be POV
+  - Staged or fake movements
+  - Long idle waiting periods
+  - Wrong environment for the task tag
+
+WORKFLOW ON YOUR PC
+  1. Record on camera
+  2. Copy file to PC
+  3. Run:
+       cd C:\Project\ROBO\scripts
+       .\Prepare-RoboSubmission.ps1 -SourceVideo "D:\path\GX010001.MP4" -TaskId "ROBO_TID0000001" -EnvironmentType "home"
+  4. Watch the video — confirm manual QA
+  5. Upload from 02_ready_to_submit to SROT
+  6. Update submission_log.csv with submitted_date
+
+FILE NAMING
+  ROBO_TID0000000.mp4  (use your real Task ID from SROT)
